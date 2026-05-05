@@ -1,0 +1,7 @@
+target/
+*.pdb
+*.exe
+text2sql_model.sptc
+.env
+.env.*
+!.env.example

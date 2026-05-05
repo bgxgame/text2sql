@@ -1309,6 +1309,7 @@ dependencies = [
 [[package]]
 name = "sptorch"
 version = "0.1.0"
+source = "git+https://github.com/hjd92215202/sptorch.git?branch=main#dae9b78fced69a19d83592a9c0f2f50c1213febf"
 dependencies = [
  "sptorch-core-autograd",
  "sptorch-core-ops",
@@ -1327,6 +1328,7 @@ dependencies = [
 [[package]]
 name = "sptorch-core-autograd"
 version = "0.1.0"
+source = "git+https://github.com/hjd92215202/sptorch.git?branch=main#dae9b78fced69a19d83592a9c0f2f50c1213febf"
 dependencies = [
  "sptorch-core-tensor",
 ]
@@ -1334,6 +1336,7 @@ dependencies = [
 [[package]]
 name = "sptorch-core-ops"
 version = "0.1.0"
+source = "git+https://github.com/hjd92215202/sptorch.git?branch=main#dae9b78fced69a19d83592a9c0f2f50c1213febf"
 dependencies = [
  "matrixmultiply",
  "sptorch-core-tensor",
@@ -1342,6 +1345,7 @@ dependencies = [
 [[package]]
 name = "sptorch-core-tensor"
 version = "0.1.0"
+source = "git+https://github.com/hjd92215202/sptorch.git?branch=main#dae9b78fced69a19d83592a9c0f2f50c1213febf"
 dependencies = [
  "thiserror",
 ]
@@ -1349,6 +1353,7 @@ dependencies = [
 [[package]]
 name = "sptorch-data"
 version = "0.1.0"
+source = "git+https://github.com/hjd92215202/sptorch.git?branch=main#dae9b78fced69a19d83592a9c0f2f50c1213febf"
 dependencies = [
  "rand",
 ]
@@ -1356,6 +1361,7 @@ dependencies = [
 [[package]]
 name = "sptorch-distributed"
 version = "0.1.0"
+source = "git+https://github.com/hjd92215202/sptorch.git?branch=main#dae9b78fced69a19d83592a9c0f2f50c1213febf"
 dependencies = [
  "prost",
  "sptorch-core-tensor",
@@ -1368,6 +1374,7 @@ dependencies = [
 [[package]]
 name = "sptorch-hal"
 version = "0.1.0"
+source = "git+https://github.com/hjd92215202/sptorch.git?branch=main#dae9b78fced69a19d83592a9c0f2f50c1213febf"
 dependencies = [
  "sptorch-core-tensor",
 ]
@@ -1375,6 +1382,7 @@ dependencies = [
 [[package]]
 name = "sptorch-hal-ffi"
 version = "0.1.0"
+source = "git+https://github.com/hjd92215202/sptorch.git?branch=main#dae9b78fced69a19d83592a9c0f2f50c1213febf"
 dependencies = [
  "libloading",
  "sptorch-core-tensor",
@@ -1384,6 +1392,7 @@ dependencies = [
 [[package]]
 name = "sptorch-live-evolution"
 version = "0.1.0"
+source = "git+https://github.com/hjd92215202/sptorch.git?branch=main#dae9b78fced69a19d83592a9c0f2f50c1213febf"
 dependencies = [
  "sptorch-core-ops",
  "sptorch-core-tensor",
@@ -1396,6 +1405,7 @@ dependencies = [
 [[package]]
 name = "sptorch-nn"
 version = "0.1.0"
+source = "git+https://github.com/hjd92215202/sptorch.git?branch=main#dae9b78fced69a19d83592a9c0f2f50c1213febf"
 dependencies = [
  "rand",
  "sptorch-core-ops",
@@ -1405,6 +1415,7 @@ dependencies = [
 [[package]]
 name = "sptorch-optim"
 version = "0.1.0"
+source = "git+https://github.com/hjd92215202/sptorch.git?branch=main#dae9b78fced69a19d83592a9c0f2f50c1213febf"
 dependencies = [
  "sptorch-core-tensor",
 ]
@@ -1412,6 +1423,7 @@ dependencies = [
 [[package]]
 name = "sptorch-serialize"
 version = "0.1.0"
+source = "git+https://github.com/hjd92215202/sptorch.git?branch=main#dae9b78fced69a19d83592a9c0f2f50c1213febf"
 dependencies = [
  "serde",
  "serde_json",
@@ -1443,6 +1455,7 @@ dependencies = [
 [[package]]
 name = "sptorch-versioning"
 version = "0.1.0"
+source = "git+https://github.com/hjd92215202/sptorch.git?branch=main#dae9b78fced69a19d83592a9c0f2f50c1213febf"
 dependencies = [
  "serde",
  "serde_json",
